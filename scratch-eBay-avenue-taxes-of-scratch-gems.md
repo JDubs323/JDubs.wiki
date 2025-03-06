@@ -1,0 +1,1 @@
+This is going to run off of scratch gems organisation it is a safe,friendly, and good source of fake money this is how much tax we will have each month.
